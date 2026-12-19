@@ -1,0 +1,130 @@
+0 HEAD
+
+0 @F1@ FAM
+  1 HUSB @I1@
+  1 WIFE @I2@
+  1 CHIL @I3@
+  1 CHIL @I4@
+  1 CHIL @I5@
+  1 OBJE
+    2 TITL Vacances
+    2 FORM mp4
+    2 FILE /2020/Vacances
+  1 MARR
+    2 PLAC Albuquerque, NM
+    2 DATE 24/03/2001
+
+0 @F2@ FAM
+  1 HUSB @I6@
+  1 WIFE @I7@
+  1 CHIL @I8@
+
+0 @F3@ FAM
+  1 HUSB @I9@
+  1 WIFE @I10@
+  1 CHILD @I6@
+  1 MARR
+    2 DATE 7 Décembre 1983
+    2 PLAC Paris
+
+0 @I1@ INDI
+  1 NAME Paul /Garnier/
+  1 SEX M
+  1 BIRT
+    2 DATE 15-03-1982
+    2 PLAC Denver, CO
+  1 FAMS @F1@
+  1 OBJE
+    2 TITL Julie
+    2 FORM png
+    2 FILE //
+
+0 @I2@ INDI
+  1 NAME Maria /Garnier/
+  1 SEX F
+  1 BIRT
+    2 DATE 30-07-1987
+    2 PLAC Amarillo, TX
+  1 FAMS @F1@
+
+0 @I3@ INDI
+  1 NAME Julie /Garnier/
+  1 SEX F
+  1 BIRT
+    2 DATE 21-04-2008
+    2 PLAC Alamogordo, NM
+  1 FAMC @F1@
+
+0 @I4@ INDI
+  1 NAME Ethan /Garnier/
+  1 SEX M
+  1 BIRT
+    2 DATE 21-04-2008
+    2 PLAC Alamogordo, NM
+  1 FAMC @F1@
+  1 OBJE
+    2 TITL ily
+    2 FORM wav
+    2 FILE /Downloads/gf
+
+0 @I5@ INDI
+  1 NAME Anna /Garnier/
+  1 SEX F
+  1 BIRT
+    2 DATE 16-09-2015
+    2 PLAC Albuquerque, NM
+  1 FAMC @F1@
+
+0 @I6@ INDI
+  1 NAME Alan /Becker/
+  1 SEX M
+  1 BIRT
+    2 DATE 08-02-1980
+    2 PLAC Lyon
+  1 FAMS @F2@
+  1 FAMC @F3@
+  1 OBJE
+    2 TITL CA_2023
+    2 FORM xls
+    2 FILE /CA_20xx/
+
+0 @I7@ INDI
+  1 NAME Jean /Friaud/
+  1 SEX M
+  1 BIRT
+    2 DATE 14-01-1985
+    2 PLAC Gap
+  1 FAMS @F2@
+
+0 @I8@ INDI
+  1 NAME Selly /Becker/
+  1 SEX F
+  1 BIRT
+    2 DATE 26-05-2006
+    2 PLAC Lyon
+  1 FAMC @F2@
+
+0 @I9@ INDI
+  1 NAME Alain /Rousseau/
+  1 SEX M
+  1 BIRT
+    2 DATE 12-10-1953
+    2 PLAC Marseille
+  1 FAMS @F3@
+  1 OBJE
+    2 TITL Jeannette
+    2 FORM jpeg
+    2 FILE heart
+
+0 @I10@ INDI
+  1 NAME Jeanne /Rousseau/
+  1 SEX F
+  1 BIRT
+    2 DATE 03-11-1958
+    2 PLAC Nice
+  1 DEAT
+    2 DATE 15-08-2001
+    2 PLAC Toulon
+  1 FAMS @F3@
+
+0 TRLR
